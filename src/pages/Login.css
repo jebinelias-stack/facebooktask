@@ -1,0 +1,84 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f0f2f5
+}
+.login {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    height: 320px;
+    width: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.login h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #000000;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+}
+.login input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+}
+.login button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #1877f2;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    color: white;
+}
+.login a {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #1877f2;
+    text-decoration: none;
+    display: block;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    
+}
+.login .create-account {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #42b72a;
+    color: white;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 17px;
+    text-decoration: none;
+    height: 25px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+}
+.fb{
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    color: #1877f2;
+    font-size: 50px;
+    margin-bottom: 20px;
+}

@@ -1,0 +1,113 @@
+.main {
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100vh;
+}
+.signup {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    height: auto;
+    width: 350px;
+    text-align: center;  
+    flex-direction: column;
+    display: flex;
+    margin-top: 10px;
+    padding: 25px;
+}
+.signup h1 {
+    margin-bottom: 6px;
+    font-size: 24px;
+    color: #000000;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+}
+.signup h4 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #606770;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+}
+.name-inputs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+.name-inputs input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+}
+.date-of-birth, .gender-options {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+.date-of-birth select {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+}
+.DOB{
+    text-align: left;
+    margin-bottom: 5px;
+    font-size: 11px;
+    color: #606770;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+}
+.contact-info input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+}
+.signup button {
+    width: 50%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color:rgb(0, 165, 0);
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 12px;
+    align-self: center;
+}
+.fb{
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    color: #1877f2;
+    font-size: 50px;
+    margin-bottom: 5px;
+}
+.link{
+    font-size: 14px;
+    color: #1877f2;
+    text-decoration: none;
+    display: block;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
